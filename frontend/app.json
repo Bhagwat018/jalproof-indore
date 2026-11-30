@@ -7,12 +7,27 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F766E"
+    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "in.indore.jalproof",
+      "infoPlist": {
+        "NSCameraUsageDescription": "JalProof Indore uses your camera to record 10-second water-conservation proofs stored locally on your device.",
+        "NSMicrophoneUsageDescription": "JalProof Indore uses your microphone while recording 10-second water-conservation proofs."
+      }
     },
     "android": {
+      "package": "in.indore.jalproof",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ],
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#0F766E",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
