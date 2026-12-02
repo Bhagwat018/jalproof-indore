@@ -270,7 +270,8 @@ router.post('/verify-frames', requireAuth, async (req: AuthRequest, res) => {
     });
   } catch (err) {
     console.error('AI verification error:', err);
-    res.status(500).json({ error: 'Failed to verify frames with AI.' });
+    const msg = err instanceof Error ? err.message : 'Failed to verify frames with AI.';
+    res.status(500).json({ error: msg });
   }
 });
 
